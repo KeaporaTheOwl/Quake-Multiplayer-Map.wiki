@@ -1,0 +1,3 @@
+# 10-4-2020
+
+As I began to think of what to do with The Arena, I thought of what goal to pursue. Should I make it maze-like? What shape? Large? Small? There were a lot of questions to answer. In the end, I decided to make a map that speaks 'deathmatch' to me. An arena battle with a compact environment where combatants have to keep in motion or be struck down by their opponents, which I believe would work well with Quake's overall speed factor. Keeping Quake's tilesets and general atmospheric vibes in mind, I thought of using the aesthetic of a ruin or underground complex, such as a prison. Seeing how I wanted to keep the map compact, verticality would be crucial, or perhaps multiple floors. With this in mind, I set out to make a concept map.
