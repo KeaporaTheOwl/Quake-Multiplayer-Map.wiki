@@ -5,5 +5,6 @@ As I began to think of what to do with The Arena, I thought of what goal to purs
 # 10-5-2020
 
 ![Quake Map](https://user-images.githubusercontent.com/56273951/95032593-c96ee280-0680-11eb-8095-16813816a634.png)
+Full-size image [here](https://user-images.githubusercontent.com/56273951/95032593-c96ee280-0680-11eb-8095-16813816a634.png)
 
 I made a top-down 2D map of the first pass of The Arena. So far, my intention is for players to have to fight on two floors, with the center of the map being blocked off by a pillar on the first floor and the top of the pillar as a vantage point on the second floor. Various weapons sit at different cardinal directions with ammo, armor, and health pickups sitting at the rest, and the ever-popular rocket launcher in an exposed area in the center of the second floor that is accessed via ramps. Ramps in the inter-cardinal directions allow players to move between floors. The center area of the first floor contains more weapons, though it is partially exposed to the platform on the second floor. Overall, I believe this compact design will serve to keep players in a constant state of battle with the ability to take risks for an enhanced arsenal.
