@@ -13,6 +13,6 @@ I made a top-down 2D map of the first pass of The Arena. So far, my intention is
 
 I finished the greyboxing of The Arena. Trenchbroom wasn't as hard as I thought it'd be, though I did have some troubles at first with making octagonal shapes that remained as proportional as possible. The top-down 2D map was made with the help of some tools in Photoshop so I had to do some math and guesstimation for the same result in Trenchbroom. The map fits my vision in basic design, though I likely will increase the size and add some hallways after I get some feedback from playtesting.
 
-#10-13-2020
+# 10-13-2020
 
 [Link to the video walkthrough of The Arena's greyboxing.](https://youtu.be/Nv5n2hJtAxE) There's some commentary over the video that gives my insight into the map's design.
