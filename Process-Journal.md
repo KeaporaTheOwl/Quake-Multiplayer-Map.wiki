@@ -30,3 +30,25 @@ After playtesting, I found a few observations that needed some fine tuning and t
 Some of my received feedback was vocal during the testing match, though much of it was given in the feedback form that I provided to players after they played the match, which I have posted the link to and pictured above. In the form, the players were asked a few questions, which varied from what they thought of the map's size, what they thought a dominant strategy was, and if they felt like the map's spawns were fair. I will likely provide an addendum to some of the questions in the future, though only for clarification's sake, as two of the questions were asking for something that a simple 1-10 can't easily provide without direction.
 
 With this feedback, I figured out what I had to do in my next iteration. First, I would need to add a little more to the map, as having just the circular area in the middle and the halls wouldn't be enough variety to keep players entertained. Second, now that I was able to experience how quickly item pickups respawn (which is unfortunately impossible in single player playtests), which allowed me to see that the positioning of some items didn't work out the way I intended, which would likely be fixed by an expansion of the map's size. Lastly, I would have to do as I thought to before — blow the map's size up enough that it'd be more comfortable but not so much that it loses its charm and chaotic energy. Multiplying the size by 2x seems like it'd be enough for the sake of making improvements.
+
+# 10-20-2020
+
+I completed some iterations on the map. I will put some before and after pictures below to demonstrate the major changes.
+
+![before 1 small](https://user-images.githubusercontent.com/56273951/96791726-95a0f600-13be-11eb-8e6f-956ebdce5ead.png)
+![after 1 small](https://user-images.githubusercontent.com/56273951/96792379-e2d19780-13bf-11eb-8c1d-84c725438008.png)
+
+While difficult to spot from a glance, I doubled the size of the map. This expansion included all hallways, ramps, pillars, and rooms. Walls were extended but not made wider. I moved the spawn points around to attempt to mend the respawning issue that I ran into in playtesting. Two spawn points are now on opposite inter-cardinal sides of the top floor, two are on opposite sides of the bottom floor (not the same sides as their top floor counterparts), and two were placed in the addition you likely can notice from the images.
+
+![before 2 small](https://user-images.githubusercontent.com/56273951/96791727-95a0f600-13be-11eb-9a2d-17866f170d42.png)
+![after 2 small](https://user-images.githubusercontent.com/56273951/96791732-96398c80-13be-11eb-8903-7c8054147964.png)
+![after 3 small](https://user-images.githubusercontent.com/56273951/96791734-96398c80-13be-11eb-8d5b-39088e7da491.png)
+
+Where there was previously a blank wall, I have added a set of hallways, with one connecting the eastern side of the first floor to the south side of the second floor and the other connecting the western side of the first floor to the north side of the second floor. Respawn points were added to the middle points of these hallways, with health kits being moved to the ends of the halls to incentivize using them strategically. There is a slight incline to achieve a small amount of verticality in this hallway, though it was largely for the sake of making an effective ramp.
+
+# 10-21-2020
+
+![before 3 small](https://user-images.githubusercontent.com/56273951/96791729-96398c80-13be-11eb-9cf2-05debe2b020e.png)
+![after 4 small](https://user-images.githubusercontent.com/56273951/96791724-95a0f600-13be-11eb-9238-cbcec1632a97.png)
+
+While a small change, I did add a small structural detail to the walls of the center chamber that don't have doors — that detail being small windows. The windows provide a sense of direction to the player, as well as providing a means for players to peek into the central chamber and eliminate players who might be camping the doorways in order to farm kills. The upper floor's windows also provide a means for players to eliminate someone who may be abusing the central pillar's cover, as they are now exposed from all four cardinal directions. I felt as if the map felt too claustrophobic without having extra lines of sight and cover, which I hope to have mended with the addition of these extra spots of vision. 
