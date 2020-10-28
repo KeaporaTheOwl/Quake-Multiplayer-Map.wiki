@@ -68,3 +68,9 @@ Very little feedback that I received needed much attention outside of the rocket
 In texturing and lighting my map I sought to convey the idea of the map being a subterranean gladiatorial arena that was dug out of the earth and reinforced with iron to prevent wear from a constant assault of bullets and explosives. The lighting was to be dim to show that it is not naturally lit, instead only having the lights of torches to guide the combatants around (and, of course, some extra lights for the sake of being good for actual gameplay). I wanted everything that wasn't naturally stone to be manufactured, hence the metal pillar in the center with metal bridges leading to it.
 
 # 10-28-2020
+
+[![Thumbnail](https://user-images.githubusercontent.com/56273951/97495588-cdb3b600-1935-11eb-88ad-22843ec8ac82.png)](https://youtu.be/eWHjNLHYrdI)
+
+[Link to the final walkthrough of The Arena.](https://youtu.be/eWHjNLHYrdI) My commentary provides my insight into the map's final design.
+
+As a whole, I quite enjoyed making this map and experimenting with new tools. While Quake isn't my area of expertise, I believe that I have created a map that's fun and engaging to play. Hopefully someone out there will try it and enjoy it.
