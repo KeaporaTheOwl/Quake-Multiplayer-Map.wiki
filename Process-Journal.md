@@ -60,3 +60,11 @@ I recently performed another playtest. The results can be found [here](https://f
 From the feedback I received, I was glad to see that the areas marked as the 'most fun' differed from last week, this time focusing less on grabbing the rocket launcher and then camping the hallways (likely spawn of the hallways being too tight previously) and instead stating that the hallways were fun to use, the center room felt usable due to the windows and their cover, and that there was actual strategy at play this time around. Spawn points were stated to be safer and less frustrating this time around. The map's size and placement of pickups had much better feedback as well. Overall the map was better received than its first incarnation and the players seemed to have much more fun playing it.
 
 Very little feedback that I received needed much attention outside of the rocket launcher being perhaps a little too oppressive. As such, I will think on reducing the spawn rate of rocket ammunition if possible. For the feedback pertaining to the map feeling visually difficult to read, I will hope that my texturing and lighting will be sufficient to fix the confusion.
+
+# 10-27-2020
+
+![Texture](https://user-images.githubusercontent.com/56273951/97493051-61838300-1932-11eb-8e64-fcc11b88af28.PNG)
+
+In texturing and lighting my map I sought to convey the idea of the map being a subterranean gladiatorial arena that was dug out of the earth and reinforced with iron to prevent wear from a constant assault of bullets and explosives. The lighting was to be dim to show that it is not naturally lit, instead only having the lights of torches to guide the combatants around (and, of course, some extra lights for the sake of being good for actual gameplay). I wanted everything that wasn't naturally stone to be manufactured, hence the metal pillar in the center with metal bridges leading to it.
+
+# 10-28-2020
